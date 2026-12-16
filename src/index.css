@@ -2487,3 +2487,8 @@ button {
     width: min(var(--wrap), calc(100% - 190px));
   }
 }
+
+.ticket__btn {
+  white-space: nowrap;
+  flex: none;
+}
