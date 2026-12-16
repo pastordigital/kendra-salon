@@ -40,7 +40,7 @@ export const HOURS = [
 
 // Fotos de muestra (Unsplash). Reemplazar por fotos reales del salón y de sus clientas.
 const PHOTOS = {
-  hero: 'photo-1600948836101-f9ffda59d250',
+  hero: 'photo-1519699047748-de8e457a634e',
   balayage: 'photo-1522337360788-8b13dee7a37e',
   color: 'photo-1580618672591-eb180b1a973f',
   blower: 'photo-1562322140-8baeececf3df',
@@ -50,7 +50,7 @@ const PHOTOS = {
   nailsSoft: 'photo-1610992015732-2449b76344bc',
   manicure: 'photo-1632345031435-8727f6897d53',
   makeup: 'photo-1487412947147-5cebf100ffc2',
-  brushes: 'photo-1457972729786-0411a3b2b626',
+  brushes: 'photo-1516975080664-ed2fc6a32937',
   serum: 'photo-1617897903246-719242758050',
   tools: 'photo-1527799820374-dcf8d9d4a388',
   bride: 'photo-1492106087820-71f1a00d2b11',

@@ -2479,3 +2479,11 @@ button {
     transform: translate(0, -50%);
   }
 }
+
+/* Deja aire para la barra lateral izquierda en escritorio */
+@media (min-width: 1081px) {
+  .wrap,
+  .hero__frame {
+    width: min(var(--wrap), calc(100% - 190px));
+  }
+}
