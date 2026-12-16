@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kendra-salon.pastor-digitalpty.workers.dev/sitemap.xml
